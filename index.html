@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Prasangika and Saurabh</title>
+  <link rel="preload" href="Corinthia-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css?v=clicker">
+</head>
+<body>
+  <main data-scene="0">
+    <div class="daylight" aria-hidden="true"></div>
+    <div class="opening">
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <!-- Extract the blue strokes from the ivory paper and thicken their edges. -->
+      <filter id="bold-ink" color-interpolation-filters="sRGB">
+        <feColorMatrix values="0 0 0 0 0
+                               0 0 0 0 0
+                               0 0 0 0 0
+                              -1.5 0 0 1.4 0"/>
+        <feGaussianBlur stdDeviation=".42"/>
+        <feComponentTransfer result="strokes">
+          <feFuncA type="linear" slope="3.6" intercept="-.06"/>
+        </feComponentTransfer>
+        <feFlood style="flood-color: var(--ink, #446898)"/>
+        <feComposite in2="strokes" operator="in"/>
+      </filter>
+      <filter id="pen" x="-15%" y="-15%" width="130%" height="130%">
+        <feTurbulence type="fractalNoise" baseFrequency=".34" numOctaves="2" result="grain"/>
+        <feDisplacementMap in="SourceGraphic" in2="grain" scale="1.6" xChannelSelector="R" yChannelSelector="G"/>
+      </filter>
+      <symbol id="note" viewBox="0 0 28 36">
+        <path fill="currentColor" d="M14 25Q15 15 14 3Q14 1 16 2C17 6 28 8 24 17Q22 20 22 17C24 12 19 11 16 8L16.4 26C17 33 4 37 3 31C2 27 9 23 14 25ZM5 31Q8 33 13 28Q9 31 5 31Z"/>
+      </symbol>
+    </svg>
+    <div class="flock" aria-hidden="true">
+      <svg viewBox="0 0 70 46"><path d="M4 10 Q23 6 34 29 Q45 8 66 9"/></svg>
+      <svg viewBox="0 0 70 46"><path d="M4 10 Q23 6 34 29 Q45 8 66 9"/></svg>
+      <svg viewBox="0 0 70 46"><path d="M4 10 Q23 6 34 29 Q45 8 66 9"/></svg>
+    </div>
+    <div class="doodle flower" aria-hidden="true">
+      <img class="stem" src="flower-loop.png" width="1254" height="1254" alt="">
+      <img class="leaf upper" src="flower-loop.png" width="1254" height="1254" alt="">
+      <img class="leaf right" src="flower-loop.png" width="1254" height="1254" alt="">
+      <img class="leaf lower" src="flower-loop.png" width="1254" height="1254" alt="">
+    </div>
+    <div class="announcement">
+      <h1>Prasangika <span>and</span> Saurabh</h1>
+      <p>are tying the knot.<br>Join us to celebrate on <span>26–27 Feb.</span></p>
+    </div>
+    <div class="doodle speaker" aria-hidden="true">
+      <img src="marshall-speaker.png" width="1254" height="1254" alt="">
+      <svg><use href="#note"/></svg>
+      <svg><use href="#note"/></svg>
+      <svg><use href="#note"/></svg>
+    </div>
+    </div>
+    <div class="evening" aria-hidden="true">
+      <div class="night"><canvas id="fireworks"></canvas></div>
+      <svg class="moon" viewBox="0 0 100 100">
+        <path fill="#ffedba26" d="M64 11C40 9 17 25 16 49C13 73 34 91 55 88Q78 86 88 65C48 81 23 33 65 10"/>
+        <path d="M27 26Q39 13 54 14M20 50Q18 68 33 77M50 84Q69 87 81 72M27 37L23 45M32 33L25 54M34 39L26 61M36 46L29 65M39 53L33 69M43 59L37 73M47 65L42 75M52 69L48 79M57 72L54 79M63 74L60 79" stroke-width="1.6"/>
+        <path d="M78 23Q77 34 86 35Q77 36 76 46Q76 37 68 35Q77 34 78 23Z" stroke-width="2"/>
+      </svg>
+      <svg class="sun sketch" viewBox="0 0 200 200">
+        <path fill="#ffdfb6" d="M99 42C134 39 161 68 158 103S133 161 97 158C63 157 39 133 42 98S68 41 102 43"/>
+        <path d="M94 46Q129 41 146 70M54 133Q68 152 89 153"/>
+        <path class="rays" d="M99 28Q100 19 97 6M148 47L157 38 165 26M171 89Q182 86 195 87M162 135L183 148M122 167L129 192M75 167L68 188M37 136L15 149M28 92L5 88M50 46L32 29"/>
+        <path class="rays short" d="M124 32L132 16M163 66L180 58M172 113L188 118M146 155L156 170M98 174L96 190M52 154L39 169M29 113L10 117M34 67L18 60M73 33L67 16"/>
+      </svg>
+      <img class="city" src="dusk-town.png" width="2172" height="724" alt="">
+      <svg class="supper wine" viewBox="0 0 94 154">
+        <path d="M23 14C20 5 72 6 71 14C70 22 24 21 23 13ZM23 14C19 30 10 56 22 71C34 87 58 87 72 71C85 54 74 30 71 14"/>
+        <path fill="#fff2d21a" d="M17 49C33 41 58 57 77 46Q80 80 48 83C29 84 15 69 17 49Z"/>
+        <path d="M46 84Q48 111 45 131M44 131C15 131 10 143 48 143C85 143 74 131 50 131M26 56Q27 65 35 70M32 57L34 61M28 28L25 39"/>
+        <path d="M8 15L9 28M3 22L15 21M81 35L90 34M85 29L86 40"/>
+      </svg>
+      <svg class="supper ramen" viewBox="0 0 174 145">
+        <path d="M14 78C18 59 152 58 159 78C163 98 19 102 14 78Z"/>
+        <path d="M14 78Q25 129 85 130C131 130 151 106 159 78M60 127L61 136Q87 141 110 136L111 127M30 98Q35 108 47 112"/>
+        <path d="M38 83C29 67 57 53 68 72C78 91 44 95 38 83ZM47 80C43 72 57 69 59 77C61 85 49 86 47 80Z"/>
+        <path d="M69 84Q76 76 84 84T99 83T116 82T133 80T149 78M112 74Q119 68 128 74T143 73"/>
+        <path d="M77 44L158 10L160 14L80 47M78 49L163 24L164 28L80 52"/>
+        <path d="M81 79C93 67 75 48 85 42Q92 37 91 48C89 60 99 66 91 77M98 78C109 67 88 46 99 39Q105 36 104 46C101 60 116 64 106 79"/>
+        <path class="steam" d="M38 51C23 40 47 34 35 23M56 48C44 37 69 25 54 12M70 35Q63 28 72 22"/>
+      </svg>
+      <svg class="scooter sketch" viewBox="0 0 182 120" aria-hidden="true">
+        <!-- Wheels and slightly wonky hubs -->
+        <path d="M33 87C29 117 70 118 67 86M41 88C39 105 60 108 59 87M49 94L51 94M122 83C113 112 151 122 155 96Q156 87 150 81M129 85C121 102 146 109 147 93Q147 86 142 84"/>
+        <!-- Saddle, curved engine cover and step-through frame -->
+        <path d="M34 51C31 42 44 43 56 44C67 46 83 38 83 49Q83 54 75 54L39 55Q34 55 34 51ZM42 55C29 58 21 70 22 85Q48 90 80 85C77 66 68 59 61 55M74 55C69 66 79 78 89 78L105 77C118 69 112 48 107 36L118 34Q136 55 118 80Q114 88 104 87L78 86"/>
+        <path d="M30 79C34 60 63 60 69 81Q54 83 31 81M23 73Q13 72 20 65L27 65M121 80Q139 64 159 83Q137 79 117 89M128 84L136 94Q141 96 140 91L135 82"/>
+        <!-- Mirror, headlight and handgrip -->
+        <path d="M108 36L105 26Q113 19 128 22L129 35Q120 36 117 34M127 22C121 22 121 36 129 35Q135 29 128 22ZM113 29L93 31Q88 26 94 26L108 25M112 22L106 12C98 15 95 5 104 5Q114 5 106 12"/>
+        <path class="hatch" d="M38 77L46 68M44 79L53 68M51 79L59 71M40 71L48 79M47 68L57 78M117 51L123 45M118 57L125 50M116 47L124 55M12 79L4 80M18 91L7 93M23 98L18 100M30 111L66 111M132 112L157 111"/>
+        <path class="love" d="M65 32C41 22 50 9 62 19C68 2 86 13 65 32ZM140 20L149 14M142 28L156 27M140 35L149 39"/>
+      </svg>
+      <svg class="cup sketch" viewBox="0 0 150 143" aria-hidden="true">
+        <path d="M14 64C9 49 105 44 107 60C112 78 12 81 14 63Q21 119 57 117C88 119 104 101 107 61M105 72C139 44 157 92 98 102M105 80C132 58 139 87 101 94"/>
+        <path d="M22 70C33 58 86 57 100 67M33 108C-23 119 28 136 74 131Q149 124 91 106M34 126Q65 132 100 122"/>
+        <path class="hatch" d="M24 91L40 79M27 98L45 83M31 102L44 91M26 83L37 99M32 81L42 94M79 108L90 99"/>
+        <path class="love" d="M62 105C35 86 55 76 62 89C75 71 88 89 62 105Z"/>
+        <path class="steam" d="M38 46C16 30 56 31 37 15M60 42C42 25 83 22 62 5M81 42C72 34 99 26 86 19"/>
+      </svg>
+    </div>
+    <section class="invitation" aria-label="Wedding details">
+      <p class="date-line">Save us a dance on <span>Feb 26–27</span></p>
+      <div class="notes">
+        <article class="venue">
+          <svg class="ink-art trail" viewBox="0 0 302 126" aria-hidden="true">
+            <path stroke-dasharray="4 7 7 6" d="M113 98C178 130 220 54 182 51C144 49 174 112 255 85"/>
+            <g class="shoes">
+              <path d="M18 28Q35 38 45 17C59 31 56 43 78 40C94 37 99 53 89 58Q61 74 31 77C23 77 23 45 18 28Z"/>
+              <path d="M24 69Q51 70 93 50M66 58Q63 43 77 41M46 34L55 28M50 40L60 34M55 45L64 40M35 57C20 45 32 39 35 46C45 32 50 47 35 57Z"/>
+              <path class="hatch" d="M14 49L6 47M14 59L5 61M24 15L20 7M34 16L37 6M72 54L79 45M79 53L85 46"/>
+            </g>
+            <g class="shoes">
+              <path d="M41 87Q57 99 71 74Q78 85 103 91C124 91 129 113 111 115Q79 116 39 110Q34 105 41 87Z"/>
+              <path d="M39 103Q74 110 119 107M95 108Q95 94 106 92M71 91L78 83M79 94L85 87M86 97L92 89M72 85C43 65 64 61 72 85C81 52 96 70 72 85Z"/>
+              <path class="hatch" d="M46 100L55 94M52 102L62 94M48 94L57 102M25 95L11 90M25 103L15 107"/>
+            </g>
+            <path class="love" d="M130 57C81 36 111 10 126 31C134 1 168 17 130 57ZM101 16L94 9M150 8L155 3"/>
+            <path d="M259 84C245 65 222 48 234 26C246 4 285 13 284 39Q284 55 259 84ZM258 57C227 35 250 25 257 39C270 20 285 38 258 57ZM251 88C234 94 282 96 270 87"/>
+            <path class="hatch" d="M236 40L248 22M238 31L249 19M239 25L246 30M289 26L297 21M290 39L298 40"/>
+          </svg>
+          <h2>Venue<svg class="ink-art flourish" viewBox="0 0 150 14" aria-hidden="true"><path d="M4 10Q53 1 146 5Q80 5 51 11"/></svg></h2>
+          <a href="https://www.google.com/maps/place/Sai+Krishna+Hill+View+Resort/@22.7260715,77.7305122,17z/data=!3m1!4b1!4m10!3m9!1s0x397dcf0067bd15ef:0x4277d7aae167808!5m3!1s2027-01-07!4m1!1i2!8m2!3d22.7260666!4d77.7330871!16s%2Fg%2F11yc53rr18?entry=ttu&amp;g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">
+            Sai Krishna Hill View Resort
+            <span>Open in Google Maps ↗</span>
+          </a>
+        </article>
+        <article class="attire">
+          <svg class="ink-art clothes" viewBox="0 0 282 150" aria-hidden="true">
+            <path d="M9 9Q128 36 273 7M13 4L10 15M268 3L272 14"/>
+            <g class="lehenga">
+              <path d="M89 29C92 22 78 23 83 16Q92 9 95 19M71 37L89 29L106 38"/>
+              <path d="M72 36L55 42L46 56L60 63L66 54L68 69Q87 74 109 68L111 55L116 61L128 53L120 41L103 36Q88 59 72 36Z"/>
+              <path d="M67 76Q86 82 109 75Q116 103 139 132Q91 151 34 132Q61 100 67 76ZM42 123Q87 139 131 123M78 84Q74 101 62 127M91 83L89 130M101 84Q107 113 117 127"/>
+              <path d="M61 41Q75 65 109 78Q122 89 136 105L141 97Q126 77 110 70Q81 58 69 38M136 105L139 112M140 101L145 107"/>
+              <path class="hatch" d="M52 134L58 128M60 136L66 129M68 138L73 131M56 127L65 137M66 130L73 138M111 138L117 131M119 136L125 129M77 111L82 103L85 111L81 115ZM97 97L100 91L104 97L101 101Z"/>
+            </g>
+            <g class="suit">
+              <path d="M197 29C200 20 184 21 193 14Q201 9 203 19M182 37L197 29L214 37"/>
+              <path d="M181 36Q170 40 162 41Q157 58 151 95L163 99L174 62L169 107Q189 112 198 99Q205 112 226 106L221 62L233 96L245 92Q238 61 231 41L214 35Q201 70 198 78Q188 56 181 36Z"/>
+              <path d="M179 39L174 53L184 55L178 60L198 78L198 99M216 39L221 51L212 54L219 59L198 78M189 39L205 48L205 37L189 48ZM175 109L172 139L190 141L198 111L205 140L222 137L219 108M176 85L188 84M208 84L220 82M207 68L217 66L212 61L208 67M193 83L194 84M193 92L194 93"/>
+              <path class="hatch" d="M154 89L164 80M155 94L163 86M156 81L162 91M213 101L222 93M219 102L223 98M214 94L221 102M180 133L188 133M208 133L217 132"/>
+            </g>
+            <path class="love" d="M25 86C-4 56 16 55 23 68C43 51 48 74 25 86ZM256 58C230 45 243 29 253 42C266 21 282 43 256 58ZM144 39L143 55M137 48L151 46M252 108L252 126M245 118L260 114"/>
+          </svg>
+          <h2>Dress code<svg class="ink-art flourish" viewBox="0 0 150 14" aria-hidden="true"><path d="M4 10Q53 1 146 5Q80 5 51 11"/></svg></h2>
+          <p>Think vibrant colours for <b>Haldi</b>, festive sparkle for <b>Sangeet</b>, and graceful pastels for the <b>Pheras, Baraat &amp; Reception</b>.</p>
+          <p>Wear what makes you feel your best, and let's make every celebration a little more special!</p>
+        </article>
+      </div>
+    </section>
+    <section class="replies" aria-label="RSVP and wedding playlist">
+      <div>
+        <h2>Will you join us?</h2>
+        <p>Please RSVP as soon as you can so we can save a seat for you and your plus-one.</p>
+        <a id="rsvp" href="https://docs.google.com/forms/d/e/1FAIpQLSck4EpDWPZOAWyDYQpXlfwuI2DpXIoANEv4kQ0kloCAaxvVsg/viewform" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 62 48" aria-hidden="true"><path d="M5 12Q26 10 56 12L57 42Q28 40 5 43ZM6 13L31 32L56 12M6 41L22 26M56 41L39 26M31 21C16 13 25 7 31 14C37 5 45 13 31 21Z"/></svg>
+          RSVP now
+        </a>
+      </div>
+      <div>
+        <h2>Our dance floor, your songs</h2>
+        <p>Add a song you’d dance to. If the invite has expired, message us your pick.</p>
+        <a href="https://open.spotify.com/playlist/5FGP2WvwCtPeMeqadNwMfo?si=d1fb17b9614d4f3c&amp;pt=b1e6e8a166d0b082f5b31a3b60f519d3" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 62 48" aria-hidden="true"><path d="M22 34L20 11L49 5L51 32C52 41 37 45 37 37Q37 31 50 30M22 34C22 45 7 47 7 40Q7 33 21 33M21 17L49 11"/></svg>
+          Join our Spotify playlist
+        </a>
+      </div>
+    </section>
+    <button class="next" type="button" aria-label="Go to sunset">
+      <svg viewBox="0 0 36 20" aria-hidden="true"><path d="M4 4Q12 9 18 16Q25 8 32 4"/></svg>
+    </button>
+  </main>
+  <details class="palette">
+    <summary>Font &amp; colors</summary>
+    <label>Font on all pages
+      <select id="script">
+        <option>Corinthia</option>
+        <option>Babylonica</option>
+        <option>Signature</option>
+        <option>Splash</option>
+        <option>Clicker Script</option>
+      </select>
+    </label>
+    <fieldset>
+      <legend id="scene-label">Day</legend>
+      <label>Font color <input type="color" id="ink" value="#446898"></label>
+      <label>Background color <input type="color" id="tint" value="#ffffff"></label>
+      <button type="button">Reset page colors</button>
+    </fieldset>
+  </details>
+  <script src="scenes.js?v=splash"></script>
+</body>
+</html>
